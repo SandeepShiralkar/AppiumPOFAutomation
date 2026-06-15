@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+  <listeners>
+	  <listener class-name="org.sandeeplearning.testUtils.Listeners"/>
+  </listeners>
+  
+  <test thread-count="5" name="ecommerce app">
+    <classes>
+      <class name="org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp"/>
+    </classes>
+  </test> 
+  
+  <test thread-count="5" name="ecommerce app">
+    <classes>
+      <class name="org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError"/>
+    </classes>
+  </test> 
+  
+  <!--<test thread-count="5" name="iOS app">-->
+    <!-- <classes>-->
+       <!--<class name="org.sandeepshiralkarlearning.iOS_Basics"/>-->
+     <!--</classes>-->
+   <!--</test> --><!-- Test -->
+</suite> <!-- Suite -->

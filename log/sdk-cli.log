@@ -1,0 +1,3502 @@
+2026-06-15T16:51:51.912Z CLI info [main]    Server listening on port: 5400
+2026-06-15T16:51:57.155Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors"}
+2026-06-15T16:51:57.306Z CLI info    Should start debug utility: undefined
+2026-06-15T16:51:57.309Z CLI info [testhub:module]   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  Starting testhub from 20472:0
+2026-06-15T16:51:57.918Z CLI info   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-06-15T16:51:57.922Z CLI info   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-06-15T16:51:58.511Z CLI info   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-06-15T16:51:58.513Z CLI info   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-06-15T16:51:58.517Z CLI info   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-06-15T16:51:59.658Z CLI info [testhub:module]   [66108ab6-1d12-44b2-b836-fb1b85088b7b]  startBuild: response=rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d
+2026-06-15T16:51:59.664Z CLI info  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T16:51:59.977Z CLI info  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T16:52:00.116Z CLI error  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  error invoking callback for eventName: {}
+2026-06-15T16:52:00.118Z CLI error  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-15T16:52:28.994Z CLI info [appautomate:service]  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  Using app: bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd
+2026-06-15T16:52:38.047Z CLI info  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T16:52:38.058Z CLI info  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-06-15T16:52:38.328Z CLI info [testhub:module]  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  stopBuild: rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d request={"finished_at":"2026-06-15T16:52:38.046Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-06-15T16:52:38.332Z CLI info  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T16:52:38.528Z CLI info [TEST REPORTING AND ANALYTICS:module]  [rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d]  [66108ab6-1d12-44b2-b836-fb1b85088b7b]  Visit https://automation.browserstack.com/builds/rv0z3picrx3tuvfuewzurkybefsrf84l5p9tbs0d to view build report, insights, and many more debugging information all at one place!
+2026-06-15T16:55:40.534Z CLI info [main]    Server listening on port: 5400
+2026-06-15T16:55:42.587Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors"}
+2026-06-15T16:55:42.715Z CLI info    Should start debug utility: undefined
+2026-06-15T16:55:42.717Z CLI info [testhub:module]   [a2da0012-5913-4959-b08f-825ceaeafd03]  Starting testhub from 12192:0
+2026-06-15T16:55:43.032Z CLI info   [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-06-15T16:55:43.036Z CLI info   [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-06-15T16:55:43.604Z CLI info   [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-06-15T16:55:43.606Z CLI info   [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-06-15T16:55:43.608Z CLI info   [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-06-15T16:55:44.490Z CLI info [testhub:module]   [a2da0012-5913-4959-b08f-825ceaeafd03]  startBuild: response=k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr
+2026-06-15T16:55:44.499Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T16:55:44.841Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T16:55:44.979Z CLI error  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  error invoking callback for eventName: {}
+2026-06-15T16:55:44.979Z CLI error  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-15T16:56:06.587Z CLI info [appautomate:service]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Using app: bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd
+2026-06-15T16:56:33.583Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'e19ea613-85fd-4a7b-9712-5a88531ed482',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:33.588Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '58a83f3f-c6dc-4f7d-8e3f-0086c0495db5',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:33.590Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'c07656c3-c707-4eff-9663-8642caa9c4a0',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:34.425Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Processing batch event [
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'e19ea613-85fd-4a7b-9712-5a88531ed482',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '58a83f3f-c6dc-4f7d-8e3f-0086c0495db5',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'c07656c3-c707-4eff-9663-8642caa9c4a0',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z'
+    },
+    logs: []
+  }
+] to 12192:0
+2026-06-15T16:56:34.432Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T16:56:54.193Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'c07656c3-c707-4eff-9663-8642caa9c4a0',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z',
+    finished_at: '2026-06-15T16:56:54.164Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:54.527Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '58a83f3f-c6dc-4f7d-8e3f-0086c0495db5',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z',
+    finished_at: '2026-06-15T16:56:54.488Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:54.558Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'c07656c3-c707-4eff-9663-8642caa9c4a0',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z',
+      finished_at: '2026-06-15T16:56:54.164Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '58a83f3f-c6dc-4f7d-8e3f-0086c0495db5',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z',
+      finished_at: '2026-06-15T16:56:54.488Z'
+    },
+    logs: []
+  }
+] to 12192:0
+2026-06-15T16:56:54.560Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T16:56:54.591Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'e19ea613-85fd-4a7b-9712-5a88531ed482',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:33.499Z',
+    finished_at: '2026-06-15T16:56:54.504Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:55.742Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'a5dd3d19-3f5c-4b27-bb81-1dccd091bc41',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.724Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:55.747Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'a3d43700-ece5-41fc-bcf3-f1b15afabdef',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.695Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:55.813Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'b127f8e7-f504-4b7b-94f5-ddd6426fb9b3',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.788Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:55.909Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'a3d43700-ece5-41fc-bcf3-f1b15afabdef',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.695Z',
+    finished_at: '2026-06-15T16:56:55.881Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:55.912Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'a5dd3d19-3f5c-4b27-bb81-1dccd091bc41',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.724Z',
+    finished_at: '2026-06-15T16:56:55.893Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:56.028Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'b127f8e7-f504-4b7b-94f5-ddd6426fb9b3',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T16:56:55.788Z',
+    finished_at: '2026-06-15T16:56:55.975Z'
+  },
+  logs: []
+} to 12192:0
+2026-06-15T16:56:56.576Z CLI info [testhub:request-queue-handler]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'e19ea613-85fd-4a7b-9712-5a88531ed482',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:33.499Z',
+      finished_at: '2026-06-15T16:56:54.504Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'a5dd3d19-3f5c-4b27-bb81-1dccd091bc41',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.724Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'a3d43700-ece5-41fc-bcf3-f1b15afabdef',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.695Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'b127f8e7-f504-4b7b-94f5-ddd6426fb9b3',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.788Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'a3d43700-ece5-41fc-bcf3-f1b15afabdef',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '97c4260b-b6ca-4a0b-8ace-66bd0df195bd',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.695Z',
+      finished_at: '2026-06-15T16:56:55.881Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'a5dd3d19-3f5c-4b27-bb81-1dccd091bc41',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: 'd4243496-cbd0-4d80-9e23-81bc8dcce3ae',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.724Z',
+      finished_at: '2026-06-15T16:56:55.893Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'b127f8e7-f504-4b7b-94f5-ddd6426fb9b3',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '51c09ed1-cc0e-43b3-8710-75c25ac929c7',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T16:56:55.788Z',
+      finished_at: '2026-06-15T16:56:55.975Z'
+    },
+    logs: []
+  }
+] to 12192:0
+2026-06-15T16:56:56.588Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T16:57:03.056Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T16:57:03.064Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-06-15T16:57:03.274Z CLI info [testhub:module]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  stopBuild: k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr request={"finished_at":"2026-06-15T16:57:03.054Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-06-15T16:57:03.277Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T16:57:03.454Z CLI info [TEST REPORTING AND ANALYTICS:module]  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  Visit https://automation.browserstack.com/builds/k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr to view build report, insights, and many more debugging information all at one place!
+2026-06-15T16:57:05.097Z CLI info  [k3wn1viamnjwqa6bssvhvznoi6bo5s95e04lmmfr]  [a2da0012-5913-4959-b08f-825ceaeafd03]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2026-06-15T17:24:57.125Z CLI info [main]    Server listening on port: 5400
+2026-06-15T17:24:59.083Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors"}
+2026-06-15T17:24:59.190Z CLI info    Should start debug utility: undefined
+2026-06-15T17:24:59.192Z CLI info [testhub:module]   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Starting testhub from 9408:0
+2026-06-15T17:24:59.499Z CLI info   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-06-15T17:24:59.504Z CLI info   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-06-15T17:25:00.097Z CLI info   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-06-15T17:25:00.098Z CLI info   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-06-15T17:25:00.099Z CLI info   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-06-15T17:25:01.028Z CLI info [testhub:module]   [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  startBuild: response=aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck
+2026-06-15T17:25:01.032Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:25:01.240Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:25:01.373Z CLI error  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  error invoking callback for eventName: {}
+2026-06-15T17:25:01.374Z CLI error  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-15T17:25:17.284Z CLI info [appautomate:service]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Using app: bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd
+2026-06-15T17:25:22.580Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'b7317bbb-0d02-47dc-9a5f-62224190382f',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.525Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:22.583Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'f64f2865-1faf-4f51-9892-59c35d609120',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.526Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:22.586Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'ffbd6bd4-65b5-4693-95ad-8509262540da',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.524Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:23.915Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Processing batch event [
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'b7317bbb-0d02-47dc-9a5f-62224190382f',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.525Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'f64f2865-1faf-4f51-9892-59c35d609120',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.526Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'ffbd6bd4-65b5-4693-95ad-8509262540da',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.524Z'
+    },
+    logs: []
+  }
+] to 9408:0
+2026-06-15T17:25:23.918Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:25:39.514Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'b7317bbb-0d02-47dc-9a5f-62224190382f',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.525Z',
+    finished_at: '2026-06-15T17:25:39.500Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:39.518Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'f64f2865-1faf-4f51-9892-59c35d609120',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.526Z',
+    finished_at: '2026-06-15T17:25:39.505Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:39.580Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'ffbd6bd4-65b5-4693-95ad-8509262540da',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:22.524Z',
+    finished_at: '2026-06-15T17:25:39.535Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.050Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'b7317bbb-0d02-47dc-9a5f-62224190382f',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.525Z',
+      finished_at: '2026-06-15T17:25:39.500Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'f64f2865-1faf-4f51-9892-59c35d609120',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.526Z',
+      finished_at: '2026-06-15T17:25:39.505Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'ffbd6bd4-65b5-4693-95ad-8509262540da',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:22.524Z',
+      finished_at: '2026-06-15T17:25:39.535Z'
+    },
+    logs: []
+  }
+] to 9408:0
+2026-06-15T17:25:40.051Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:25:40.421Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  onTestSessionEvent: empty capabilities for driver=-1922324752
+2026-06-15T17:25:40.423Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  onTestSessionEvent: empty capabilities for driver=-1922324729
+2026-06-15T17:25:40.425Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  onTestSessionEvent: empty capabilities for driver=-1922324730
+2026-06-15T17:25:40.448Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '073fb310-383a-4d7c-bcc9-9bca994416e1',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.283Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.456Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'aa614eb5-978c-490f-9f7f-85a75e107977',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.265Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.458Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '34a607fc-6800-4848-8fe4-b2ca95270530',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.291Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.658Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'aa614eb5-978c-490f-9f7f-85a75e107977',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.265Z',
+    finished_at: '2026-06-15T17:25:40.635Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.697Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '073fb310-383a-4d7c-bcc9-9bca994416e1',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.283Z',
+    finished_at: '2026-06-15T17:25:40.670Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:40.743Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '34a607fc-6800-4848-8fe4-b2ca95270530',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:25:40.291Z',
+    finished_at: '2026-06-15T17:25:40.735Z'
+  },
+  logs: []
+} to 9408:0
+2026-06-15T17:25:42.078Z CLI info [testhub:request-queue-handler]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Processing batch event [
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '073fb310-383a-4d7c-bcc9-9bca994416e1',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.283Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'aa614eb5-978c-490f-9f7f-85a75e107977',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.265Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '34a607fc-6800-4848-8fe4-b2ca95270530',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.291Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'aa614eb5-978c-490f-9f7f-85a75e107977',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '949ea205-57ca-4afb-90b1-057f5d99368c',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.265Z',
+      finished_at: '2026-06-15T17:25:40.635Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '073fb310-383a-4d7c-bcc9-9bca994416e1',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '65ddc3bf-dd06-4358-87f0-31afae280080',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.283Z',
+      finished_at: '2026-06-15T17:25:40.670Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '34a607fc-6800-4848-8fe4-b2ca95270530',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '960ad750-2786-40d8-aee3-9f42bb05382a',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:25:40.291Z',
+      finished_at: '2026-06-15T17:25:40.735Z'
+    },
+    logs: []
+  }
+] to 9408:0
+2026-06-15T17:25:42.080Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:25:42.707Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:25:42.715Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-06-15T17:25:42.913Z CLI info [testhub:module]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  stopBuild: aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck request={"finished_at":"2026-06-15T17:25:42.706Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-06-15T17:25:42.918Z CLI info  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:25:43.078Z CLI info [TEST REPORTING AND ANALYTICS:module]  [aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck]  [7efa3d09-c345-4b8b-b021-37f87eb8cf2e]  Visit https://automation.browserstack.com/builds/aovtapyy0t8yix9eyqzk0apgfrk53qokkziu0zck to view build report, insights, and many more debugging information all at one place!
+2026-06-15T17:35:34.909Z CLI info [main]    Server listening on port: 5400
+2026-06-15T17:35:36.130Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors"}
+2026-06-15T17:35:36.186Z CLI info    Should start debug utility: undefined
+2026-06-15T17:35:36.188Z CLI info [testhub:module]   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  Starting testhub from 23052:0
+2026-06-15T17:35:36.367Z CLI info   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-06-15T17:35:36.369Z CLI info   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-06-15T17:35:36.870Z CLI info   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-06-15T17:35:36.872Z CLI info   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-06-15T17:35:36.874Z CLI info   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-06-15T17:35:37.666Z CLI info [testhub:module]   [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  startBuild: response=291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv
+2026-06-15T17:35:37.669Z CLI info  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:35:38.072Z CLI info  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:35:38.215Z CLI error  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  error invoking callback for eventName: {}
+2026-06-15T17:35:38.217Z CLI error  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-15T17:35:49.869Z CLI info [appautomate:service]  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  Using app: bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd
+2026-06-15T17:35:53.195Z CLI info  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:35:53.200Z CLI info  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-06-15T17:35:53.519Z CLI info [testhub:module]  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  stopBuild: 291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv request={"finished_at":"2026-06-15T17:35:53.194Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-06-15T17:35:53.523Z CLI info  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:35:53.680Z CLI info [TEST REPORTING AND ANALYTICS:module]  [291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv]  [adcde1d6-f3f5-482c-a138-8a223dcec2eb]  Visit https://automation.browserstack.com/builds/291af8dxyamd1c69stvfykv7xhjtwde5kofoytvv to view build report, insights, and many more debugging information all at one place!
+2026-06-15T17:36:40.919Z CLI info [main]    Server listening on port: 5400
+2026-06-15T17:36:41.717Z CLI info    Config : {"userName":"[REDACTED]","accessKey":"[REDACTED]","projectName":"BrowserStack Sample","buildName":"browserstack build","buildIdentifier":"#${BUILD_NUMBER}","app":"bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd","platforms":[{"deviceName":"Samsung Galaxy S22 Ultra","platformVersion":"12.0","platformName":"android"},{"deviceName":"Samsung Galaxy S21","platformVersion":"11.0","platformName":"android"},{"deviceName":"Google Pixel 6 Pro","platformVersion":"12.0","platformName":"android"}],"parallelsPerPlatform":1,"source":"java:appium-eclipse:v1.0.10","browserstackLocal":true,"debug":false,"networkLogs":false,"consoleLogs":"errors"}
+2026-06-15T17:36:41.801Z CLI info    Should start debug utility: undefined
+2026-06-15T17:36:41.802Z CLI info [testhub:module]   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Starting testhub from 26168:0
+2026-06-15T17:36:41.913Z CLI info   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-06-15T17:36:41.915Z CLI info   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-06-15T17:36:42.404Z CLI info   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://hub-use.browserstack.com
+2026-06-15T17:36:42.407Z CLI info   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://hub-usw.browserstack.com
+2026-06-15T17:36:42.408Z CLI info   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-06-15T17:36:43.168Z CLI info [testhub:module]   [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  startBuild: response=mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl
+2026-06-15T17:36:43.173Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:36:43.383Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:36:43.520Z CLI error  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  error invoking callback for eventName: {}
+2026-06-15T17:36:43.520Z CLI error  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Error: invalid percyToken=null
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-06-15T17:36:54.104Z CLI info [appautomate:service]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Using app: bs://c15f26fad7c3714d1d8fc5b75be8de205282d6fd
+2026-06-15T17:36:57.885Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '4c684d06-94b2-4183-9584-cc4f516b34d6',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.836Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:36:57.887Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'd2e2b30e-488a-4344-8d35-c4426e6ef9cd',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.840Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:36:57.889Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '5eb33b3b-c38c-4266-8b96-e6507ffcc0b4',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.840Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:36:59.246Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Processing batch event [
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '4c684d06-94b2-4183-9584-cc4f516b34d6',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.836Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'd2e2b30e-488a-4344-8d35-c4426e6ef9cd',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.840Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '5eb33b3b-c38c-4266-8b96-e6507ffcc0b4',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.840Z'
+    },
+    logs: []
+  }
+] to 26168:0
+2026-06-15T17:36:59.249Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:37:11.622Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'd2e2b30e-488a-4344-8d35-c4426e6ef9cd',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.840Z',
+    finished_at: '2026-06-15T17:37:11.611Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:11.668Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '5eb33b3b-c38c-4266-8b96-e6507ffcc0b4',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.840Z',
+    finished_at: '2026-06-15T17:37:11.656Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:12.284Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695687
+2026-06-15T17:37:12.286Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695688
+2026-06-15T17:37:12.298Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'ab8e67a3-7f1f-4c2c-b89d-fac4033acb07',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:12.159Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:12.299Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '5c0787ea-cccc-4259-bcb7-7562eb066ff4',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:12.170Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:12.375Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'ab8e67a3-7f1f-4c2c-b89d-fac4033acb07',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:12.159Z',
+    finished_at: '2026-06-15T17:37:12.362Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:12.390Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '5c0787ea-cccc-4259-bcb7-7562eb066ff4',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:12.170Z',
+    finished_at: '2026-06-15T17:37:12.381Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:12.989Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '4c684d06-94b2-4183-9584-cc4f516b34d6',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:36:57.836Z',
+    finished_at: '2026-06-15T17:37:12.920Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:13.171Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695665
+2026-06-15T17:37:13.191Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '2057f168-e50e-45a2-a08e-c6f5e275dafa',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:13.150Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:13.331Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '2057f168-e50e-45a2-a08e-c6f5e275dafa',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+    started_at: '2026-06-15T17:37:13.150Z',
+    finished_at: '2026-06-15T17:37:13.314Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:13.336Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Processing batch event [
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'd2e2b30e-488a-4344-8d35-c4426e6ef9cd',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.840Z',
+      finished_at: '2026-06-15T17:37:11.611Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '5eb33b3b-c38c-4266-8b96-e6507ffcc0b4',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.840Z',
+      finished_at: '2026-06-15T17:37:11.656Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'ab8e67a3-7f1f-4c2c-b89d-fac4033acb07',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:12.159Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '5c0787ea-cccc-4259-bcb7-7562eb066ff4',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:12.170Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'ab8e67a3-7f1f-4c2c-b89d-fac4033acb07',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '1b0e8aa3-e302-498c-9841-d36f03dc1475',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:12.159Z',
+      finished_at: '2026-06-15T17:37:12.362Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '5c0787ea-cccc-4259-bcb7-7562eb066ff4',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '9d206261-702b-4190-b1d7-9f1a4ddac939',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:12.170Z',
+      finished_at: '2026-06-15T17:37:12.381Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '4c684d06-94b2-4183-9584-cc4f516b34d6',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:36:57.836Z',
+      finished_at: '2026-06-15T17:37:12.920Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '2057f168-e50e-45a2-a08e-c6f5e275dafa',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:13.150Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: '2057f168-e50e-45a2-a08e-c6f5e275dafa',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '35044962-02e3-445c-8643-6ad0a2fac796',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC4_HybridApp'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC4_HybridApp.java',
+      started_at: '2026-06-15T17:37:13.150Z',
+      finished_at: '2026-06-15T17:37:13.314Z'
+    },
+    logs: []
+  }
+] to 26168:0
+2026-06-15T17:37:13.338Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:37:13.831Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '1053a3d1-5bf2-4a9f-87c5-36a9cba56128',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:13.822Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.092Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '1053a3d1-5bf2-4a9f-87c5-36a9cba56128',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:13.822Z',
+    finished_at: '2026-06-15T17:37:14.078Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.151Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '84feabb7-0060-4d01-ac33-6905ae9c3a3e',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.144Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.162Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'd0391855-64ae-46ac-aa9a-eec835d77b35',
+    name: 'ConfigureAppium',
+    result: 'pending',
+    test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.145Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.195Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+    name: 'preSetup',
+    result: 'pending',
+    test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.178Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.372Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+    name: 'preSetup',
+    result: 'failed',
+    test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.178Z',
+    finished_at: '2026-06-15T17:37:14.324Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.431Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: '84feabb7-0060-4d01-ac33-6905ae9c3a3e',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.144Z',
+    finished_at: '2026-06-15T17:37:14.422Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.514Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+    name: 'preSetup',
+    result: 'pending',
+    test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.497Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.604Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+    name: 'preSetup',
+    result: 'failed',
+    test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.497Z',
+    finished_at: '2026-06-15T17:37:14.590Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.675Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_CLASS',
+    framework: 'TestNG',
+    uuid: 'd0391855-64ae-46ac-aa9a-eec835d77b35',
+    name: 'ConfigureAppium',
+    result: 'failed',
+    test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.145Z',
+    finished_at: '2026-06-15T17:37:14.668Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.713Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695665
+2026-06-15T17:37:14.722Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  makeIntegrations: empty capabilities for driver=170695665
+2026-06-15T17:37:14.724Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-06-15T17:37:14.702Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-0' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.767Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '42622259-7e8e-43db-9207-924c53396e5d',
+    name: 'preSetup',
+    result: 'pending',
+    test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.751Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.784Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695688
+2026-06-15T17:37:14.799Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  makeIntegrations: empty capabilities for driver=170695688
+2026-06-15T17:37:14.800Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-06-15T17:37:14.776Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-2' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.844Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  TestRunFinished: event={"test_hook_last_started":"BEFORE_METHOD","test_failure_type":"UnhandledError","test_rerun_name":"ecommerce app error validation-0","test_result_at":"2026-06-15T13:37:14.756952800","test_scope":"Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError","test_framework_name":"TestNG","test_tags":["smoke"],"cbt_session_created":true,"test_started_at":"2026-06-15T13:37:14.702100300","platform_index":0,"test_failure":[{"backtrace":["java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])\" because \"this.driver\" is null\r","\tat org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.preSetup(GS_eCommerce_TC2_NameFieldError.java:28)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r","\tat org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r","\tat java.base/java.lang.Thread.run(Thread.java:1474)\r"]}],"test_framework_version":"7.12.0","test_logs":[],"test_scopes":["Suite","org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError"],"test_code":"public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException","test_id":"ecommerce app error validation-0@0","test_uuid":"6ed099bd-722a-4113-ac37-c97f932fcf6e","test_ended_at":"2026-06-15T13:37:14.761941300","automate_session_name":"ecommerce app error validation-00","hookAttachStartMs":1781545034111,"test_hook_last_finished":"BEFORE_METHOD","test_session_name":"org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError-FillForm","accumulated_error_messages":[],"custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])\" because \"this.driver\" is null","test_location":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_hooks_started":{"BEFORE_METHOD":[],"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_result":"skipped","test_hooks_finished":{"BEFORE_METHOD":[{"hook_name":"preSetup","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:14.178981300","hook_id":"67317b6f-83f1-4c9c-a733-38a56b253bf7","hook_logs":[],"logs":[],"key":"BEFORE_METHOD","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.324595300","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}],"BEFORE_CLASS":[{"hook_name":"ConfigureAppium","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:13.822932900","hook_id":"1053a3d1-5bf2-4a9f-87c5-36a9cba56128","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.078251800","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}]},"hook_id":"67317b6f-83f1-4c9c-a733-38a56b253bf7","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm","accumulated_session_status":null,"logs":[]}
+2026-06-15T17:37:14.846Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'skipped',
+    duration_in_ms: 59,
+    started_at: '2026-06-15T17:37:14.702Z',
+    finished_at: '2026-06-15T17:37:14.761Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-0' },
+    hooks: [
+      '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+      '1053a3d1-5bf2-4a9f-87c5-36a9cba56128'
+    ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.854Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'BEFORE_METHOD',
+    framework: 'TestNG',
+    uuid: '42622259-7e8e-43db-9207-924c53396e5d',
+    name: 'preSetup',
+    result: 'failed',
+    test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.751Z',
+    finished_at: '2026-06-15T17:37:14.842Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.919Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  TestRunFinished: event={"test_hook_last_started":"BEFORE_METHOD","test_failure_type":"UnhandledError","test_rerun_name":"ecommerce app error validation-2","test_result_at":"2026-06-15T13:37:14.809810600","test_scope":"Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError","test_framework_name":"TestNG","test_tags":["smoke"],"cbt_session_created":true,"test_started_at":"2026-06-15T13:37:14.776899700","platform_index":2,"test_failure":[{"backtrace":["java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])\" because \"this.driver\" is null\r","\tat org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.preSetup(GS_eCommerce_TC2_NameFieldError.java:28)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r","\tat org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)\r","\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r","\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r","\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r","\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r","\tat java.base/java.lang.Thread.run(Thread.java:1474)\r"]}],"test_framework_version":"7.12.0","test_logs":[],"test_scopes":["Suite","org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError"],"test_code":"public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException","test_id":"ecommerce app error validation-2@2","test_uuid":"ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755","test_ended_at":"2026-06-15T13:37:14.815795500","automate_session_name":"ecommerce app error validation-22","hookAttachStartMs":1781545034441,"test_hook_last_finished":"BEFORE_METHOD","test_session_name":"org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError-FillForm","accumulated_error_messages":[],"custom_metadata":{},"test_failure_reason":"java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])\" because \"this.driver\" is null","test_location":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_hooks_started":{"BEFORE_METHOD":[],"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_result":"skipped","test_hooks_finished":{"BEFORE_METHOD":[{"hook_name":"preSetup","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:14.497664100","hook_id":"4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22","hook_logs":[],"logs":[],"key":"BEFORE_METHOD","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.590399400","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}],"BEFORE_CLASS":[{"hook_name":"ConfigureAppium","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:14.144074200","hook_id":"84feabb7-0060-4d01-ac33-6905ae9c3a3e","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.422845900","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}]},"hook_id":"4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm","accumulated_session_status":null,"logs":[]}
+2026-06-15T17:37:14.920Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'skipped',
+    duration_in_ms: 39,
+    started_at: '2026-06-15T17:37:14.776Z',
+    finished_at: '2026-06-15T17:37:14.815Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-2' },
+    hooks: [
+      '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+      '84feabb7-0060-4d01-ac33-6905ae9c3a3e'
+    ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:14.943Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695665
+2026-06-15T17:37:14.959Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'c76023e1-fb57-4021-a9df-28cf340091a8',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.924Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:15.026Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695687
+2026-06-15T17:37:15.125Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695688
+2026-06-15T17:37:15.127Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  makeIntegrations: empty capabilities for driver=170695687
+2026-06-15T17:37:15.128Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunStarted',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-06-15T17:37:15.020Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: undefined,
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-1' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:15.146Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'b47965d5-5552-483e-bfd2-71b8c7fa202c',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:15.074Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:15.159Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'c76023e1-fb57-4021-a9df-28cf340091a8',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:14.924Z',
+    finished_at: '2026-06-15T17:37:15.151Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:15.247Z CLI warn [TEST REPORTING AND ANALYTICS:java:testng]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  TestRunFinished: event={"test_hook_last_started":"BEFORE_METHOD","test_failure_type":"UnhandledError","test_rerun_name":"ecommerce app error validation-1","test_result_at":"2026-06-15T13:37:15.148907400","test_scope":"Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError","test_framework_name":"TestNG","test_tags":["smoke"],"cbt_session_created":true,"test_started_at":"2026-06-15T13:37:15.020250100","platform_index":1,"test_failure":[{"backtrace":["org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. ","Host info: host: 'SHIRALKAR', ip: '10.0.0.248'","Build info: version: '4.44.0', revision: 'da2039b'","System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'","Driver info: io.appium.java_client.android.AndroidDriver","Command: [null, newSession {capabilities=[null]}]","Capabilities {}\r","\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:621)\r","\tat io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:217)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:202)\r","\tat io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)\r","\tat io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)\r","\tat io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)\r","\tat org.sandeeplearning.testUtils.GS_BaseTest.ConfigureAppium(GS_BaseTest.java:75)\r","\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r","\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r","\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r","\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r","\tat org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)\r","\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\r","\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r","\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r","\tat org.testng.TestRunner.run(TestRunner.java:616)\r","\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r","\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r","\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r","\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r","\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r","\tat java.base/java.lang.Thread.run(Thread.java:1474)\r","Caused by: java.lang.NullPointerException\r","\tat java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)\r","\tat java.base/java.util.Collections$2.tryAdvance(Collections.java:5182)\r","\tat java.base/java.util.Collections$2.forEachRemaining(Collections.java:5190)\r","\tat java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)\r","\tat java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)\r","\tat java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)\r","\tat java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)\r","\tat java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:723)\r","\tat org.openqa.selenium.remote.NewSessionPayload.create(NewSessionPayload.java:89)\r","\tat org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)\r","\tat io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)\r","\tat io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)\r","\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)\r","\t... 25 more\r"]}],"test_framework_version":"7.12.0","test_logs":[],"test_scopes":["Suite","org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError"],"test_code":"public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException","test_id":"ecommerce app error validation-1@1","test_uuid":"47044729-a0bf-4cbb-a0aa-0fff732ff997","test_ended_at":"2026-06-15T13:37:15.149904900","automate_session_name":"ecommerce app error validation-11","hookAttachStartMs":1781545034687,"test_hook_last_finished":"BEFORE_METHOD","test_session_name":"org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError-FillForm","accumulated_error_messages":[],"custom_metadata":{},"test_failure_reason":"org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. \nHost info: host: 'SHIRALKAR', ip: '10.0.0.248'\nBuild info: version: '4.44.0', revision: 'da2039b'\nSystem info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'\nDriver info: io.appium.java_client.android.AndroidDriver\nCommand: [null, newSession {capabilities=[null]}]\nCapabilities {}","test_location":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_hooks_started":{"BEFORE_METHOD":[],"BEFORE_CLASS":[]},"test_file_path":"src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","test_result":"skipped","test_hooks_finished":{"BEFORE_METHOD":[{"hook_name":"preSetup","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:14.751966800","hook_id":"42622259-7e8e-43db-9207-924c53396e5d","hook_logs":[],"logs":[],"key":"BEFORE_METHOD","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.842724900","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}],"BEFORE_CLASS":[{"hook_name":"ConfigureAppium","hook_result":"failed","test_file_path":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java","event_started_at":"2026-06-15T13:37:14.145074100","hook_id":"d0391855-64ae-46ac-aa9a-eec835d77b35","hook_logs":[],"logs":[],"key":"BEFORE_CLASS","custom_metadata":{},"event_ended_at":"2026-06-15T13:37:14.668191500","test_location":"AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java"}]},"hook_id":"42622259-7e8e-43db-9207-924c53396e5d","test_meta":{},"isBrowserstackAutomationSession":true,"test_name":"FillForm","accumulated_session_status":null,"logs":[]}
+2026-06-15T17:37:15.250Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'TestRunFinished',
+  test_run: {
+    type: 'test',
+    framework: 'TestNG',
+    uuid: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+    name: 'FillForm',
+    body: {
+      lang: 'java',
+      code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+    },
+    identifier: 'FillForm',
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    meta: {},
+    result: 'skipped',
+    duration_in_ms: 129,
+    started_at: '2026-06-15T17:37:15.020Z',
+    finished_at: '2026-06-15T17:37:15.149Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: 'org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. \n' +
+      "Host info: host: 'SHIRALKAR', ip: '10.0.0.248'\n" +
+      "Build info: version: '4.44.0', revision: 'da2039b'\n" +
+      "System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'\n" +
+      'Driver info: io.appium.java_client.android.AndroidDriver\n' +
+      'Command: [null, newSession {capabilities=[null]}]\n' +
+      'Capabilities {}',
+    retry_of: null,
+    custom_metadata: {},
+    tags: [ 'smoke' ],
+    customRerunParam: { rerun_name: 'ecommerce app error validation-1' },
+    hooks: [
+      '42622259-7e8e-43db-9207-924c53396e5d',
+      'd0391855-64ae-46ac-aa9a-eec835d77b35'
+    ],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: false,
+      app_automate: true,
+      lts: false
+    }
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:15.354Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Processing batch event [
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '1053a3d1-5bf2-4a9f-87c5-36a9cba56128',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:13.822Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '1053a3d1-5bf2-4a9f-87c5-36a9cba56128',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:13.822Z',
+      finished_at: '2026-06-15T17:37:14.078Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '84feabb7-0060-4d01-ac33-6905ae9c3a3e',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.144Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'd0391855-64ae-46ac-aa9a-eec835d77b35',
+      name: 'ConfigureAppium',
+      result: 'pending',
+      test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.145Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+      name: 'preSetup',
+      result: 'pending',
+      test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.178Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+      name: 'preSetup',
+      result: 'failed',
+      test_run_id: 'a37a073c-758a-4e31-acfe-9e3318f177fe',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.178Z',
+      finished_at: '2026-06-15T17:37:14.324Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: '84feabb7-0060-4d01-ac33-6905ae9c3a3e',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.144Z',
+      finished_at: '2026-06-15T17:37:14.422Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+      name: 'preSetup',
+      result: 'pending',
+      test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.497Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+      name: 'preSetup',
+      result: 'failed',
+      test_run_id: 'a3710513-9e55-434f-94b5-b6dc99010f0f',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.497Z',
+      finished_at: '2026-06-15T17:37:14.590Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_CLASS',
+      framework: 'TestNG',
+      uuid: 'd0391855-64ae-46ac-aa9a-eec835d77b35',
+      name: 'ConfigureAppium',
+      result: 'failed',
+      test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.145Z',
+      finished_at: '2026-06-15T17:37:14.668Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-06-15T17:37:14.702Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-0' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '42622259-7e8e-43db-9207-924c53396e5d',
+      name: 'preSetup',
+      result: 'pending',
+      test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.751Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-06-15T17:37:14.776Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-2' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'skipped',
+      duration_in_ms: 59,
+      started_at: '2026-06-15T17:37:14.702Z',
+      finished_at: '2026-06-15T17:37:14.761Z',
+      failure: [
+        {
+          backtrace: [
+            'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null\r',
+            '\tat org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.preSetup(GS_eCommerce_TC2_NameFieldError.java:28)\r',
+            '\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r',
+            '\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r',
+            '\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r',
+            '\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r',
+            '\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r',
+            '\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r',
+            '\tat org.testng.TestRunner.run(TestRunner.java:616)\r',
+            '\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r',
+            '\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r',
+            '\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r',
+            '\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r',
+            '\tat java.base/java.lang.Thread.run(Thread.java:1474)\r'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: 'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-0' },
+      hooks: [
+        '67317b6f-83f1-4c9c-a733-38a56b253bf7',
+        '1053a3d1-5bf2-4a9f-87c5-36a9cba56128'
+      ],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'BEFORE_METHOD',
+      framework: 'TestNG',
+      uuid: '42622259-7e8e-43db-9207-924c53396e5d',
+      name: 'preSetup',
+      result: 'failed',
+      test_run_id: '1ecf3a12-b1b1-4ac4-ae4f-3701615360b8',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.751Z',
+      finished_at: '2026-06-15T17:37:14.842Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'skipped',
+      duration_in_ms: 39,
+      started_at: '2026-06-15T17:37:14.776Z',
+      finished_at: '2026-06-15T17:37:14.815Z',
+      failure: [
+        {
+          backtrace: [
+            'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null\r',
+            '\tat org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.preSetup(GS_eCommerce_TC2_NameFieldError.java:28)\r',
+            '\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r',
+            '\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)\r',
+            '\tat org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)\r',
+            '\tat org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)\r',
+            '\tat org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)\r',
+            '\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r',
+            '\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r',
+            '\tat org.testng.TestRunner.run(TestRunner.java:616)\r',
+            '\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r',
+            '\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r',
+            '\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r',
+            '\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r',
+            '\tat java.base/java.lang.Thread.run(Thread.java:1474)\r'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: 'java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "this.driver" is null',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-2' },
+      hooks: [
+        '4ad2ea44-45f5-4975-aa5f-b9fb4deb1b22',
+        '84feabb7-0060-4d01-ac33-6905ae9c3a3e'
+      ],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'c76023e1-fb57-4021-a9df-28cf340091a8',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.924Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunStarted',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-06-15T17:37:15.020Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: undefined,
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-1' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunStarted',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'b47965d5-5552-483e-bfd2-71b8c7fa202c',
+      name: 'tearDown',
+      result: 'pending',
+      test_run_id: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:15.074Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'HookRunFinished',
+    hook_run: {
+      type: 'hook',
+      hook_type: 'AFTER_CLASS',
+      framework: 'TestNG',
+      uuid: 'c76023e1-fb57-4021-a9df-28cf340091a8',
+      name: 'tearDown',
+      result: 'failed',
+      test_run_id: '6ed099bd-722a-4113-ac37-c97f932fcf6e',
+      body: { lang: 'java', code: null },
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      custom_metadata: {},
+      tags: [],
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      started_at: '2026-06-15T17:37:14.924Z',
+      finished_at: '2026-06-15T17:37:15.151Z'
+    },
+    logs: []
+  },
+  {
+    event_type: 'TestRunFinished',
+    test_run: {
+      type: 'test',
+      framework: 'TestNG',
+      uuid: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+      name: 'FillForm',
+      body: {
+        lang: 'java',
+        code: 'public void org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError.FillForm() throws java.lang.InterruptedException'
+      },
+      identifier: 'FillForm',
+      scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+      scopes: [
+        'Suite',
+        'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+      ],
+      file_name: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      vc_filepath: '',
+      location: 'src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+      meta: {},
+      result: 'skipped',
+      duration_in_ms: 129,
+      started_at: '2026-06-15T17:37:15.020Z',
+      finished_at: '2026-06-15T17:37:15.149Z',
+      failure: [
+        {
+          backtrace: [
+            'org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. ',
+            "Host info: host: 'SHIRALKAR', ip: '10.0.0.248'",
+            "Build info: version: '4.44.0', revision: 'da2039b'",
+            "System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'",
+            'Driver info: io.appium.java_client.android.AndroidDriver',
+            'Command: [null, newSession {capabilities=[null]}]',
+            'Capabilities {}\r',
+            '\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:621)\r',
+            '\tat io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:308)\r',
+            '\tat org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:217)\r',
+            '\tat org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:202)\r',
+            '\tat io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:98)\r',
+            '\tat io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:109)\r',
+            '\tat io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:108)\r',
+            '\tat org.sandeeplearning.testUtils.GS_BaseTest.ConfigureAppium(GS_BaseTest.java:75)\r',
+            '\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)\r',
+            '\tat java.base/java.lang.reflect.Method.invoke(Method.java:565)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)\r',
+            '\tat org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)\r',
+            '\tat org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)\r',
+            '\tat org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)\r',
+            '\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1604)\r',
+            '\tat org.testng.TestRunner.privateRun(TestRunner.java:741)\r',
+            '\tat org.testng.TestRunner.run(TestRunner.java:616)\r',
+            '\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:421)\r',
+            '\tat org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)\r',
+            '\tat org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)\r',
+            '\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\r',
+            '\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\r',
+            '\tat java.base/java.lang.Thread.run(Thread.java:1474)\r',
+            'Caused by: java.lang.NullPointerException\r',
+            '\tat java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:214)\r',
+            '\tat java.base/java.util.Collections$2.tryAdvance(Collections.java:5182)\r',
+            '\tat java.base/java.util.Collections$2.forEachRemaining(Collections.java:5190)\r',
+            '\tat java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)\r',
+            '\tat java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)\r',
+            '\tat java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)\r',
+            '\tat java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)\r',
+            '\tat java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:723)\r',
+            '\tat org.openqa.selenium.remote.NewSessionPayload.create(NewSessionPayload.java:89)\r',
+            '\tat org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:61)\r',
+            '\tat io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:178)\r',
+            '\tat io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:243)\r',
+            '\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)\r',
+            '\t... 25 more\r'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: 'org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. \n' +
+        "Host info: host: 'SHIRALKAR', ip: '10.0.0.248'\n" +
+        "Build info: version: '4.44.0', revision: 'da2039b'\n" +
+        "System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'\n" +
+        'Driver info: io.appium.java_client.android.AndroidDriver\n' +
+        'Command: [null, newSession {capabilities=[null]}]\n' +
+        'Capabilities {}',
+      retry_of: null,
+      custom_metadata: {},
+      tags: [ 'smoke' ],
+      customRerunParam: { rerun_name: 'ecommerce app error validation-1' },
+      hooks: [
+        '42622259-7e8e-43db-9207-924c53396e5d',
+        'd0391855-64ae-46ac-aa9a-eec835d77b35'
+      ],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: false,
+        app_automate: true,
+        lts: false
+      }
+    },
+    logs: []
+  }
+] to 26168:0
+2026-06-15T17:37:15.357Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:37:16.078Z CLI warn [TEST REPORTING AND ANALYTICS:java]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  onTestSessionEvent: empty capabilities for driver=170695687
+2026-06-15T17:37:16.086Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunStarted',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '2d5e4a7c-5a3b-482b-aded-98e60328a860',
+    name: 'tearDown',
+    result: 'pending',
+    test_run_id: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:16.057Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:16.169Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: 'b47965d5-5552-483e-bfd2-71b8c7fa202c',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: 'ac8ceeba-9ac1-4676-8ab7-bc7ce5e78755',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:15.074Z',
+    finished_at: '2026-06-15T17:37:16.155Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:16.228Z CLI info [testhub:request-queue-handler]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Added the event {
+  event_type: 'HookRunFinished',
+  hook_run: {
+    type: 'hook',
+    hook_type: 'AFTER_CLASS',
+    framework: 'TestNG',
+    uuid: '2d5e4a7c-5a3b-482b-aded-98e60328a860',
+    name: 'tearDown',
+    result: 'failed',
+    test_run_id: '47044729-a0bf-4cbb-a0aa-0fff732ff997',
+    body: { lang: 'java', code: null },
+    scope: 'Suite.org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError',
+    custom_metadata: {},
+    tags: [],
+    scopes: [
+      'Suite',
+      'org.sandeepshiralkarlearning.GS_eCommerce_TC2_NameFieldError'
+    ],
+    file_name: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    vc_filepath: '',
+    location: 'AppiumPOFAutomation\\src\\test\\java\\org\\sandeepshiralkarlearning\\GS_eCommerce_TC2_NameFieldError.java',
+    started_at: '2026-06-15T17:37:16.057Z',
+    finished_at: '2026-06-15T17:37:16.222Z'
+  },
+  logs: []
+} to 26168:0
+2026-06-15T17:37:17.060Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-06-15T17:37:17.068Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-06-15T17:37:17.496Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-06-15T17:37:17.752Z CLI info [testhub:module]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  stopBuild: mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl request={"finished_at":"2026-06-15T17:37:17.059Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-06-15T17:37:17.754Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-06-15T17:37:17.920Z CLI info [TEST REPORTING AND ANALYTICS:module]  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  Visit https://automation.browserstack.com/builds/mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl to view build report, insights, and many more debugging information all at one place!
+2026-06-15T17:37:18.498Z CLI info  [mgxkyiypsodcei9m12xfe3wi5j3gy3bagko1mssl]  [d104b3a9-7acc-4eb5-a68e-c5a35a201cb8]  [PRODUCTION] Making POST request to https://eds.browserstack.com

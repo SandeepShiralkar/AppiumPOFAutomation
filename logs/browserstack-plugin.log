@@ -1,0 +1,100 @@
+12:29:46.711 [main] INFO  c.b.launchers.LaunchMavenCommand - Executing maven archetype command - browserstack-sdk-archetype-integrate
+12:29:46.783 [main] INFO  c.b.launchers.LaunchMavenCommand - The maven properties for launcher are [archetypeArtifactId=browserstack-sdk-archetype-integrate, BROWSERSTACK_ACCESS_KEY=Gvxs6Q9qkQy14FtwFXzk, groupId=com.browserstack, BROWSERSTACK_APP=bs://sample.app, BROWSERSTACK_FRAMEWORK=java, version=1.0, PROJECT_NAME=BrowserStack Sample, archetypeVersion=1.5, archetypeGroupId=com.browserstack, artifactId=java-archetype-integrate, BROWSERSTACK_USERNAME=sandeepshiralkar_gC6U15, BUILD_NAME=browserstack build, BROWSERSTACK_SOURCE=java:appium-eclipse:v1.0.10]
+12:30:24.327 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+12:30:24.327 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:30:24.331 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+12:30:24.333 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+12:30:24.333 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:30:24.336 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+12:31:05.797 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+12:31:05.797 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:31:05.801 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+12:31:05.806 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+12:31:05.807 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:31:05.810 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+12:51:16.852 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+12:51:16.948 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+12:51:16.961 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:51:16.968 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+12:55:28.605 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+12:55:28.609 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+12:55:28.616 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+12:55:28.618 [Worker-23: Launching AppiumPOFAutomation_testng.xml] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+13:24:37.343 [Worker-27: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+13:24:37.364 [Worker-27: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+13:24:37.378 [Worker-27: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:24:37.381 [Worker-27: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+13:28:51.472 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+13:28:51.472 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:28:51.475 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+13:28:51.477 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+13:28:51.477 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:28:51.480 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+13:35:23.463 [Worker-38: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+13:35:23.470 [Worker-38: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+13:35:23.474 [Worker-38: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:35:23.476 [Worker-38: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+13:36:32.619 [Worker-42: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The previous launch removed.
+13:36:32.621 [Worker-42: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Existing javaagentArgline (BROWSERSTACK_JAVAAGENT_ARGLINE) in plugin prefs is 
+13:36:32.625 [Worker-42: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:36:32.627 [Worker-42: Launching AppiumPOFAutomation_testng_smoke.xml] INFO  c.b.BrowserStackPluginActivator - The environment variables for the launch configuration are {BROWSERSTACK_EXEC_SOURCE=eclipse/1.0.10}
+13:58:20.698 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+13:58:20.727 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:58:20.730 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+13:58:20.732 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+13:58:20.732 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:58:20.735 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+13:58:29.828 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+13:58:29.828 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:58:29.830 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+13:58:29.831 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+13:58:29.832 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:58:29.836 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+13:59:59.987 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+13:59:59.988 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+13:59:59.991 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:00:00.068 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:00:00.068 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:00:00.071 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+14:02:20.941 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:02:20.942 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:02:20.944 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:02:20.945 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:02:20.946 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:02:20.948 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+14:03:44.085 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:03:44.086 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:03:44.089 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumAutomation
+14:03:44.090 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:03:44.090 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:03:44.092 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumAutomation
+14:04:48.325 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:04:48.325 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:04:48.328 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumAutomation
+14:04:48.329 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:04:48.329 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:04:48.330 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumAutomation
+14:07:09.970 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:07:09.971 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:07:09.975 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:07:09.977 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:07:09.977 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:07:09.979 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+14:08:07.528 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:08:07.528 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:08:07.530 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:08:07.531 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:08:07.532 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:08:07.534 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+14:16:52.499 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:16:52.500 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:16:52.503 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:16:52.505 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:16:52.505 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:16:52.507 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
+14:20:34.649 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackEnabled
+14:20:34.650 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:20:34.655 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackEnabled : true P/AppiumPOFAutomation
+14:20:34.656 [main] INFO  c.b.a.BrowserStackPropertyTester - Testing : isBrowserStackDisabled
+14:20:34.656 [main] INFO  c.b.BrowserStackPluginActivator - Prefs Keys []
+14:20:34.661 [main] INFO  c.b.a.BrowserStackPropertyTester - Validation Result isBrowserStackDisabled : false P/AppiumPOFAutomation
